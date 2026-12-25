@@ -1,4 +1,4 @@
-![Latent Flow Matching](assets/cover.svg)
+![Latent Flow Matching · 同一批 24 个起点分别沿左右两类速度场积分，图中呈现第一个坐标的变化。](assets/cover.svg)
 
 # 潜空间流匹配 · 条件速度场与采样覆盖
 
@@ -10,10 +10,13 @@ All three point clouds occupy four quadrants. Their mean radii range from 0.275 
 
 ![相同种子下，步数增加时点云逐渐散开，覆盖象限数保持为四。 At a fixed seed, the same four quadrants fill up at three different spreads.](assets/results.svg)
 
+**图 1**　a–c 固定采样种子 7，比较左侧类别的 128 个合成样本。坐标以目标中心为原点，圆环半径 r 为样本到质心的平均距离。<br>
+**Fig. 1**　a–c compare 128 synthetic left-class samples at seed 7. Coordinates are relative to the target center. Each radius r is the mean distance from the sample centroid.
+
 **运行与测试 · Quick start**　Python 3.10+ · 标准库 · Standard library
 
 ```sh
-python flow.py  --steps 24 --seeds 7 42
+python flow.py --steps 24 --seeds 7 42
 python -m unittest discover -v
 ```
 
